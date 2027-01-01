@@ -1,1 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gothic Christmas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="gothic-frame"></div>
+  <div class="gothic-bg"></div>
+  <div class="mist"></div>
+  
+  <!-- Snowflakes -->
+  <div class="snowflake" style="left: 10%; animation-duration: 10s; animation-delay: 0s;">❅</div>
+  <div class="snowflake" style="left: 20%; animation-duration: 12s; animation-delay: 2s;">❆</div>
+  <div class="snowflake" style="left: 30%; animation-duration: 11s; animation-delay: 1s;">❅</div>
+  <div class="snowflake" style="left: 40%; animation-duration: 13s; animation-delay: 3s;">❆</div>
+  <div class="snowflake" style="left: 50%; animation-duration: 10s; animation-delay: 2s;">❅</div>
+  <div class="snowflake" style="left: 60%; animation-duration: 12s; animation-delay: 1s;">❆</div>
+  <div class="snowflake" style="left: 70%; animation-duration: 11s; animation-delay: 2s;">❅</div>
+  <div class="snowflake" style="left: 80%; animation-duration: 13s; animation-delay: 0s;">❆</div>
+  <div class="snowflake" style="left: 90%; animation-duration: 10s; animation-delay: 3s;">❅</div>
 
+  <!-- Candles -->
+  <div class="candle" style="top: 20%; left: 10%;">
+    <div class="candle-flame"></div>
+  </div>
+  <div class="candle" style="top: 15%; right: 12%;">
+    <div class="candle-flame"></div>
+  </div>
+
+  <!-- Holly -->
+  <div class="holly" style="top: 10%; left: 5%;">🎄</div>
+  <div class="holly" style="top: 20%; right: 8%;">🎄</div>
+
+  <!-- Baubles -->
+  <div class="bauble red" style="top: 30%; left: 15%;"></div>
+  <div class="bauble gold" style="top: 40%; right: 20%;"></div>
+  <div class="bauble purple" style="top: 50%; left: 25%;"></div>
+  <div class="bauble red" style="top: 35%; right: 10%;"></div>
+  <div class="bauble gold" style="top: 55%; left: 80%;"></div>
+</body>
+</html>
